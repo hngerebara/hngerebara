@@ -2,7 +2,7 @@
 # Hey there! :wave::smiley:
 
 <!-- Introduction -->
-I'm **Hope Ngerebara** — once a **Full-Stack Software Developer** and now an **AI Agent & Automation Developer** 🚀.  
+I'm **Hope Ngerebara** — a **Full-Stack Software Developer** and also an **AI Agent & Automation Developer** 🚀.  
 I’ve always loved building things that solve **real-world problems** 🌍, and lately I’ve found a new passion:  
 crafting **AI-powered automation** that makes work smarter, faster, and more impactful.  
 
